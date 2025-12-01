@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body{
+  background-color: #808080cd;
+  flex-wrap: wrap;
+}
